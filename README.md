@@ -18,6 +18,22 @@ linked in [the monthly progress
 reports](https://sia.tech/monthly-grant-report-template) to determine the
 completion of each milestone.
 
+## Architecture
+
+When applying for a grant, applicants should provide a high-level architecture
+overview. This overview should include all the moving parts of the system, such
+as:
+
+- Client applications (web, mobile, desktop, browser extensions etc.)
+- Backend servers
+- Proxies and middleware
+- Databases and storage systems
+- Third-party integrations
+- Communication between components
+
+This can be a diagram or a written description and helps the grant committee and
+reviewers understand the scope and complexity of the project.
+
 ## Development Process
 
 With your milestones and tasks defined, you can begin development. The following
@@ -49,6 +65,23 @@ README file can be found [here](example-grant/README.md). The minimum
 requirements for a README file are a brief overview of the repo and its purpose
 as well as instructions on how to build the code.
 
+### Security Best Practices
+
+When developing your project, follow security best practices to protect users
+and their data:
+
+- **Credential Management**: Never commit credentials such as passwords to
+  version control or include them in your binaries. Use environment variables or
+  secure secret management solutions instead.
+- **Input Validation**: Validate and sanitize all user inputs to prevent
+  injection attacks.
+- **Dependency Management**: Keep dependencies up to date and regularly audit
+  them for known vulnerabilities.
+- **Secure Communication**: Use encrypted connections (HTTPS, TLS) for all
+  communication over untrusted networks.
+- **Access Control**: Implement proper authentication and authorization
+  mechanisms where applicable.
+
 ### Checklist
 
 The following checklist summarizes the key points of the development process:
@@ -62,6 +95,7 @@ The following checklist summarizes the key points of the development process:
 - [ ] README files contain
   - [ ] Overview of the repository and its purpose
   - [ ] Instructions on how to build and run the code
+- [ ] Security best practices followed
 
 ## Progress Reporting
 
